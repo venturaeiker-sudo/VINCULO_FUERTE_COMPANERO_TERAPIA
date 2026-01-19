@@ -1,0 +1,7 @@
+{
+  "name": "Vínculo Fuerte - Compañero de Terapias en Casa",
+  "description": "Una aplicación diseñada para empoderar y guiar a padres y cuidadores en el acompañamiento terapéutico y conductual de niños en el hogar, con apoyo emocional y planes personalizados.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
